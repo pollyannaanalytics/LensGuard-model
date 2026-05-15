@@ -4,4 +4,7 @@ version = "0.1.0"
 description = "On-device deep learning model for detecting hidden camera lenses, deployed as an Android app. Built with PyTorch (YOLOv8) → TFLite."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "opencv-python>=4.13.0.92",
+    "yt-dlp>=2026.3.17",
+]
